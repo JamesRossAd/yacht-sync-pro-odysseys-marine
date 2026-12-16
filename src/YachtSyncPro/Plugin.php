@@ -8,6 +8,7 @@
 
 			$this->AdminBar = new YachtSyncPro_AdminDashboard_AdminBar();
 			$this->AdminDashboard = new YachtSyncPro_AdminDashboard_SettingsPanel();
+			$this->ManualSync = new YachtSyncPro_AdminDashboard_ManualSync();
 			$this->StylesAndScripts = new YachtSyncPro_StylesAndScripts();
 
 			$this->PostTypes = new YachtSyncPro_PostTypes();

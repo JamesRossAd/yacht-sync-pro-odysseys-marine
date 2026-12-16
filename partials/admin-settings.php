@@ -1,5 +1,7 @@
 <div class="wrap">
 	<h2><?php echo esc_html( get_admin_page_title() ); ?></h2>
+	<?php settings_errors(); ?>
+	<?php ( new YachtSyncPro_AdminDashboard_ManualSync() )->render_panel(); ?>
 
 	<form action="options.php" method="post">
 		<?php
